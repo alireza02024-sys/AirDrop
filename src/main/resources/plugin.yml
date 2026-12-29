@@ -1,0 +1,17 @@
+
+name: AirDrop
+version: 1.0.0
+main: me.airdrop.AirDrop
+api-version: '1.21'
+author: MoximoOwner
+description: Random valuable AirDrop events
+
+commands:
+  airdrop:
+    description: Manage AirDrop events
+    usage: /airdrop start or /airdrop stop
+    permission: airdrop.admin
+
+permissions:
+  airdrop.admin:
+    default: op
