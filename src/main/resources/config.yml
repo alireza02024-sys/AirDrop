@@ -1,0 +1,11 @@
+
+world: world
+
+min-x: -1000
+max-x: 1000
+min-z: -1000
+max-z: 1000
+
+interval-minutes: 10
+countdown-seconds: 10
+despawn-minutes: 5
